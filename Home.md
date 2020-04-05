@@ -1,10 +1,12 @@
 # COVID-19 in Russia
 
+[[Plotting Government Data]]
+
+## Historical Data
+
 ![2020-03-23](https://raw.githubusercontent.com/timothy-makarov/COVID-19/master/images/data_20200323.png)
 
 ![2020-03-25](https://raw.githubusercontent.com/timothy-makarov/COVID-19/master/images/dataoff_20200325.png)
-
-fixme 
 
 ![2020-03-25](https://raw.githubusercontent.com/timothy-makarov/COVID-19/master/images/dataoff_20200325.png)
 
