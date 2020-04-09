@@ -17,3 +17,11 @@
 ### 2020-04-07
 
 ![2020-04-07](https://github.com/timothy-makarov/COVID-19/blob/master/images/plot_infected_20200407.png)
+
+### 2020-04-08
+
+![2020-04-08](https://github.com/timothy-makarov/COVID-19/blob/master/images/plot_infected_20200408.png)
+
+### 2020-04-09
+
+![2020-04-09](https://github.com/timothy-makarov/COVID-19/blob/master/images/plot_infected_20200409.png)
