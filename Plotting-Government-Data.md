@@ -2,7 +2,7 @@
 
 ## Reports
 
-See PDF reports here [#1](../../issues/1).
+See [PDF reports](https://github.com/timothy-makarov/COVID-19/issues/1).
 
 ## The Total Number of Infected
 
