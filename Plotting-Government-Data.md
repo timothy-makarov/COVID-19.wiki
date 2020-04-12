@@ -1,5 +1,9 @@
 # Plotting Gathered Data
 
+## Reports
+
+See PDF reports here [#1](../../issues/1).
+
 ## The Total Number of Infected
 
 ### 2020-04-04
