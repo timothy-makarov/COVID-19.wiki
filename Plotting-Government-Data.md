@@ -29,3 +29,8 @@ See [COVID-19 Example Reports (PDF) ](https://github.com/timothy-makarov/COVID-1
 ### 2020-04-09
 
 ![2020-04-09](https://github.com/timothy-makarov/COVID-19/blob/master/images/plot_infected_20200409.png)
+
+### 2020-04-24
+
+![2020-04-24](https://github.com/timothy-makarov/COVID-19/blob/master/images/plot_infected_rate_20200424.png)
+
