@@ -99,3 +99,5 @@
 ![2020-05-08](https://raw.githubusercontent.com/timothy-makarov/COVID-19/master/images/dataoff_20200508.png)
 
 ![2020-05-09](https://raw.githubusercontent.com/timothy-makarov/COVID-19/master/images/dataoff_20200509.png)
+
+![2020-05-10](https://raw.githubusercontent.com/timothy-makarov/COVID-19/master/images/dataoff_20200510.png)
