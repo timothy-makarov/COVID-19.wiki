@@ -2,7 +2,9 @@
 
 [[Plotting Government Data]]
 
-## Historical Data
+## Official Data
+
+### March, 2020
 
 ![2020-03-23](https://raw.githubusercontent.com/timothy-makarov/COVID-19/master/images/data_20200323.png)
 
@@ -21,6 +23,8 @@
 ![2020-03-30](https://raw.githubusercontent.com/timothy-makarov/COVID-19/master/images/dataoff_20200330.png)
 
 ![2020-03-31](https://raw.githubusercontent.com/timothy-makarov/COVID-19/master/images/dataoff_20200331.png)
+
+### April, 2020
 
 ![2020-04-01](https://raw.githubusercontent.com/timothy-makarov/COVID-19/master/images/dataoff_20200401.png)
 
@@ -82,6 +86,8 @@
 
 ![2020-04-30](https://raw.githubusercontent.com/timothy-makarov/COVID-19/master/images/dataoff_20200430.png)
 
+### May, 2020
+
 ![2020-05-01](https://raw.githubusercontent.com/timothy-makarov/COVID-19/master/images/dataoff_20200501.png)
 
 ![2020-05-02](https://raw.githubusercontent.com/timothy-makarov/COVID-19/master/images/dataoff_20200502.png)
@@ -141,3 +147,9 @@
 ![2020-05-29](https://raw.githubusercontent.com/timothy-makarov/COVID-19/master/images/dataoff_20200529.png)
 
 ![2020-05-30](https://raw.githubusercontent.com/timothy-makarov/COVID-19/master/images/dataoff_20200530.png)
+
+![2020-05-31](https://raw.githubusercontent.com/timothy-makarov/COVID-19/master/images/dataoff_20200531.png)
+
+### June, 2020
+
+...
