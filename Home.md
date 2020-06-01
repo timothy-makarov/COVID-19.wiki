@@ -152,4 +152,4 @@
 
 ### June, 2020
 
-...
+![2020-06-01](https://raw.githubusercontent.com/timothy-makarov/COVID-19/master/images/dataoff_20200601.png)
